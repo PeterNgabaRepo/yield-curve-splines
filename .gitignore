@@ -1,0 +1,12 @@
+# Octave and MATLAB working files
+*.asv
+*.m~
+*~
+octave-workspace
+*.mex*
+slprj/
+
+# System files
+.DS_Store
+Thumbs.db
+example/fitted_curve_plot.png
