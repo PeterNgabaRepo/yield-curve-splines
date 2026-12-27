@@ -26,7 +26,7 @@ Tested in GNU Octave 8.4.
 
 From a graduate team project by Peter Ngaba, Dongwei Zhang and Reina Cadena.
 
-- **Peter Ngaba:** the basis and knot functions, from his own pseudocode of the paper.
+- **Peter Ngaba:** the basis and knot functions, from my own pseudocode of the paper.
 - **Dongwei Zhang:** the fit, evaluation and minimum-discount functions.
 
 The basis was later corrected, and the tests and example were added, with AI assistance. The team's market data is not included.
